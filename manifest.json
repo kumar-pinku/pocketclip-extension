@@ -1,12 +1,29 @@
 {
     "manifest_version": 3,
-    "version": "1.1",
+    "version": "1.2",
     "name": "PocketClip",
     "action": {
         "default_popup": "index.html",
-        "default_icon": "dollor.png"
+        "default_icon": {
+            "16": "dollor.png",
+            "48": "dollor.png",
+            "128": "dollor.png"
+        }
     },
-         "permissions": [
-         "tabs"
+    "icons": {
+        "16": "dollor.png",
+        "48": "dollor.png",
+        "128": "dollor.png"
+    },
+    "background": {
+        "service_worker": "background.js"
+    },
+    "side_panel": {
+        "default_path": "sidepanel.html"
+    },
+    "permissions": [
+        "tabs",
+        "storage",
+        "sidePanel"
     ]
 }
