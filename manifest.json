@@ -4,23 +4,23 @@
     "name": "PocketClip",
     "description": "Save tab URLs and text snippets instantly. Access your stash from any tab, copy with one click, and clear when done.",
     "action": {
-        "default_popup": "index.html",
+        "default_popup": "src/popup/index.html",
         "default_icon": {
-            "16": "dollor.png",
-            "48": "dollor.png",
-            "128": "dollor.png"
+            "16": "assets/icons/icon.png",
+            "48": "assets/icons/icon.png",
+            "128": "assets/icons/icon.png"
         }
     },
     "icons": {
-        "16": "dollor.png",
-        "48": "dollor.png",
-        "128": "dollor.png"
+        "16": "assets/icons/icon.png",
+        "48": "assets/icons/icon.png",
+        "128": "assets/icons/icon.png"
     },
     "background": {
-        "service_worker": "background.js"
+        "service_worker": "src/background/background.js"
     },
     "side_panel": {
-        "default_path": "sidepanel.html"
+        "default_path": "src/sidepanel/sidepanel.html"
     },
     "permissions": [
         "tabs",
