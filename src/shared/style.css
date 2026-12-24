@@ -291,7 +291,7 @@ textarea::placeholder {
   border:0}
 .sidepanel-mode {
   width:100%;
-  min-width:280px;
+  min-width:160px;
   height:100vh}
 .sidepanel-mode .main-container {
   height:100vh;
@@ -301,6 +301,19 @@ textarea::placeholder {
   min-height:66px}
 .sidepanel-mode .workspace {
   padding-top:9px}
+.resize-handle {
+  position:fixed;
+  left:0;
+  top:0;
+  width:5px;
+  height:100vh;
+  cursor:ew-resize;
+  z-index:9999;
+  background:transparent;
+  transition:background .15s}
+.resize-handle:hover,
+.resize-handle.dragging {
+  background:linear-gradient(to right,#7852ff55,transparent)}
 @media(max-width:370px) {
   .header {
   padding-left:16px}
