@@ -9,14 +9,24 @@
 </head>
 <body>
     <section class="main-container">
-        <div class="container">
-            <textarea id="myTextarea"></textarea><br>
-            <button id="save-input">SAVE INPUT</button>
-            <button id="save-btn">SAVE TAB</button>
-            <button id="delete-all-Item">DELETE ALL</button>
+        <div class="header">
+            <img src="dollor.png" alt="PocketClip" class="header-logo">
+            <h1>PocketClip</h1>
+            <button id="open-sidepanel" title="Open as sidebar">⇥</button>
+        </div>
+        <div class="input-area">
+            <textarea id="myTextarea" placeholder="Type a note or paste a link..."></textarea>
+            <div class="actions">
+                <button id="save-input">Save Note</button>
+                <button id="save-btn">+ Save Tab</button>
+                <button id="delete-all-Item">Clear All</button>
+            </div>
         </div>
         <ul id="Item-list"></ul>
+        <div class="sticky-footer">
+            <a href="https://kumarpinku.com" target="_blank">Built by Pinku Kumar</a>
+        </div>
     </section>
-        <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
