@@ -2,6 +2,7 @@
     "manifest_version": 3,
     "version": "1.2",
     "name": "PocketClip",
+    "description": "Save tab URLs and text snippets instantly. Access your stash from any tab, copy with one click, and clear when done.",
     "action": {
         "default_popup": "index.html",
         "default_icon": {
