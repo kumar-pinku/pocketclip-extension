@@ -1,32 +1,7 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../shared/style.css">
-    <title>PocketClip</title>
-</head>
-<body>
-    <section class="main-container">
-        <div class="header">
-            <img src="../../assets/icons/icon.png" alt="PocketClip" class="header-logo">
-            <h1>PocketClip</h1>
-            <button id="open-sidepanel" title="Open as sidebar">⇥</button>
-        </div>
-        <div class="input-area">
-            <textarea id="myTextarea" placeholder="Type a note or paste a link..."></textarea>
-            <div class="actions">
-                <button id="save-input">Save Note</button>
-                <button id="save-btn">+ Save Tab</button>
-                <button id="delete-all-Item">Clear All</button>
-            </div>
-        </div>
-        <ul id="Item-list"></ul>
-        <div class="sticky-footer">
-            <a href="https://kumarpinku.com" target="_blank">Built by Pinku Kumar</a>
-        </div>
-    </section>
-    <script src="../shared/script.js"></script>
-</body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="../shared/style.css"><title>PocketClip</title></head>
+<body><section class="main-container">
+<header class="header"><svg class="header-wave" viewBox="0 0 440 100" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="wave" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3154c7"/><stop offset=".55" stop-color="#7042e4"/><stop offset="1" stop-color="#292264"/></linearGradient></defs><path fill="url(#wave)" d="M440 0H286C260 12 266 32 238 57S192 81 170 100h270Z"/><path fill="#151832" opacity=".65" d="M440 7c-65-5-85 12-111 41s-37 41-76 52h187Z"/></svg><img src="../../assets/icons/icon.png" alt="" class="header-logo"><div class="brand"><h1>Pocket <span>Clip</span></h1><p>Your quick clipboard pocket</p></div><svg class="header-sparkles" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="m21 10 2.5 7.5L31 20l-7.5 2.5L21 30l-2.5-7.5L11 20l7.5-2.5Z M10 2l1.6 4.4L16 8l-4.4 1.6L10 14 8.4 9.6 4 8l4.4-1.6Z M3 13l.8 2.2L6 16l-2.2.8L3 19l-.8-2.2L0 16l2.2-.8Z"/></svg><button id="open-sidepanel" title="Open as sidebar" aria-label="Open as sidebar">⇥</button></header>
+<main class="workspace"><div class="input-area"><label class="sr-only" for="myTextarea">Text or link to save</label><div class="input-wrap"><textarea id="myTextarea" rows="1" placeholder="Type or paste something..."></textarea></div><div class="actions"><button id="save-input"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12l4 4v12a2 2 0 0 1-2 2Z"/><path d="M7 3v6h10V3M7 21v-8h10v8"/></svg><span>Save Input</span></button><button id="save-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg><span>Save Tab</span></button><button id="delete-all-Item" title="Double-click to delete all saved items"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7M14 10v7"/></svg><span>Delete All</span></button></div></div>
+<ul id="Item-list" aria-label="Saved pages"></ul><p id="status" class="sr-only" role="status"></p></main>
+<footer class="sticky-footer"><span>Always within reach.</span><a href="https://kumarpinku.com" target="_blank" rel="noopener noreferrer">Built by Pinku Kumar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></footer></section><script src="../shared/script.js"></script></body></html>
