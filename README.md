@@ -11,30 +11,36 @@ PocketClip is a lightweight Chrome extension for saving things you need right no
 - Save any text snippet or note
 - Copy any saved item to clipboard instantly
 - Delete items individually or clear everything at once
-- Persists across browser sessions via localStorage
+- Persists across browser sessions via `chrome.storage.local`
+- Side panel support with resizable width (drag the left edge)
 
-## Installation Guide
+## Installation
 
-### Download the Extension
-Download the code files as a `.zip` from this repository.
+> No Chrome Web Store listing yet — install manually in a few steps.
 
-### Extract the Files
-Extract the contents of the downloaded `.zip` file to a folder on your local system.
+### 1. Download the zip
 
-### Open Chrome Extensions
-In Google Chrome, open a new tab and navigate to `chrome://extensions/`.
+Go to the [**Releases**](../../releases) page and download the latest `pocketclip.zip`.
 
-### Enable Developer Mode
-In the top right corner of the Extensions page, toggle the switch for **Developer mode** to the ON position.
+### 2. Unzip
 
-### Load Unpacked Extension
-Click on the **Load unpacked** button that appears.
+Extract the zip to any folder on your computer (e.g. `~/Downloads/pocketclip`).
 
-### Select Extension Folder
-Navigate to the folder where you extracted the extension files and select it.
+### 3. Open Chrome Extensions
 
-### Verify Installation
-Assuming there are no errors, PocketClip will be successfully loaded into your browser. Click the extension icon in the toolbar to start using it.
+Navigate to `chrome://extensions/` in Chrome.
+
+### 4. Enable Developer Mode
+
+Toggle **Developer mode** on (top-right corner of the Extensions page).
+
+### 5. Load the extension
+
+Click **Load unpacked** and select the folder you extracted in step 2.
+
+### 6. Done
+
+PocketClip will appear in your toolbar. Pin it for easy access. Click the icon to open the popup, or use the side panel button to open it as a persistent sidebar.
 
 ## Contributing
 
