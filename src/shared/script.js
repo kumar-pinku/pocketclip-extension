@@ -75,10 +75,7 @@ saveInputItem.addEventListener("click", function () {
 if (openSidePanelBtn) {
   openSidePanelBtn.addEventListener("click", () => {
     chrome.tabs.query({ active: true, currentWindow: true }, (tabs) => {
-      chrome.runtime.sendMessage({
-        action: "openSidePanel",
-        windowId: tabs[0].windowId,
-      });
+      chrome.sidePanel.open({ windowId: tabs[0].windowId });
       window.close();
     });
   });
