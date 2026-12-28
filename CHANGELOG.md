@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.2.1] - 2026-12-28
+### Fixed
+- Sidebar open button now works on the first click — previously failed due to a MV3 service worker race condition where the background worker was not yet awake to receive the message
+
 ## [1.2.0] - 2024-12-24
 ### Added
 - Side panel support — open PocketClip as a persistent sidebar
